@@ -1356,7 +1356,7 @@ html[lang="ko"] .hero h1 { word-break: keep-all; }
   position: relative;
   container-type: inline-size;
   width: 100%;
-  max-width: 460px;
+  max-width: 360px;
   aspect-ratio: 1 / 0.92;
   justify-self: center;
   border-radius: var(--radius);
