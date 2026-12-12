@@ -188,10 +188,46 @@
           <div class="fix__text">
             <p class="fix__problem"><span>Problem</span>You look a word up, then forget it.</p>
             <h3>Scan it. Get a lesson.</h3>
-            <p>Point your camera at a menu, sign, or manga page. WordDex builds a 12-round lesson around the word, then brings it back with spaced review until it sticks.</p>
+            <p>Point your camera at a menu, sign, or manga page. One scan becomes a full lesson: quizzes, review cards, explanations, and speaking and listening practice. Spaced review brings it back until it sticks.</p>
           </div>
-          <div class="fix__shot">
-            <img src="/assets/scan-capture.png" width="472" height="1024" alt="Scanning Japanese text with the WordDex camera" loading="lazy" decoding="async">
+          <div class="burst" aria-label="One scan of a page turns into a lesson, review cards, an explanation, and speaking and listening practice" role="img">
+            <div class="burst__glow" aria-hidden="true"></div>
+            <svg class="burst__rays" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M50 50 L4 6 M50 50 L96 8 M50 50 L100 52 M50 50 L94 96 M50 50 L6 94 M50 50 L0 50 M50 50 L50 0 M50 50 L50 100"/>
+            </svg>
+            <div class="burst__phone" aria-hidden="true">
+              <div class="burst__screen">
+                <div class="burst__page">
+                  <span>あなたの</span><span>世界全体が、</span><span>あなたの</span><span class="hl">教科書。</span>
+                </div>
+                <i class="burst__corner c1"></i><i class="burst__corner c2"></i><i class="burst__corner c3"></i><i class="burst__corner c4"></i>
+                <i class="burst__beam"></i>
+              </div>
+              <div class="burst__shutter"></div>
+            </div>
+            <div class="bcard bcard--lesson" aria-hidden="true">
+              <b class="bcard__tag">Lesson</b>
+              <p class="bcard__q">What does <span class="jp">教科書</span> mean?</p>
+              <span class="opt ok">textbook</span><span class="opt">notebook</span><span class="opt">library</span>
+            </div>
+            <div class="bcard bcard--review" aria-hidden="true">
+              <b class="bcard__tag">Review card</b>
+              <p class="bcard__big jp">教科書</p>
+              <p class="bcard__sub">きょうかしょ · textbook</p>
+            </div>
+            <div class="bcard bcard--explain" aria-hidden="true">
+              <b class="bcard__tag">Explanation</b>
+              <p class="bcard__sub"><span class="jp chip">が</span> marks the subject: <em>your whole world</em> is the textbook.</p>
+            </div>
+            <div class="bcard bcard--speak" aria-hidden="true">
+              <b class="bcard__tag">Speaking</b>
+              <div class="bcard__row"><span class="mic">●</span><span class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+            </div>
+            <div class="bcard bcard--listen" aria-hidden="true">
+              <b class="bcard__tag">Listening</b>
+              <div class="bcard__row"><span class="play">▶</span><span class="bcard__sub">Listen &amp; choose</span></div>
+            </div>
+            <i class="spark s1" aria-hidden="true">✦</i><i class="spark s2" aria-hidden="true">✦</i><i class="spark s3" aria-hidden="true">✦</i><i class="spark s4" aria-hidden="true">✦</i>
           </div>
         </article>
         <article class="fix fix--reverse" data-tone="mint">
@@ -332,5 +368,17 @@
 
 <script src="/assets/shots.js" defer></script>
 
+  <script>
+    (function () {
+      var b = document.querySelector('.burst');
+      if (!b || !('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      b.classList.add('burst--armed');
+      new IntersectionObserver(function (es, o) {
+        es.forEach(function (e) {
+          if (e.isIntersecting) { b.classList.add('burst--go'); o.disconnect(); }
+        });
+      }, { threshold: 0.45 }).observe(b);
+    })();
+  </script>
 </body>
 </html>
