@@ -1632,3 +1632,10 @@ html[lang="ko"] .hero h1 { word-break: keep-all; }
 .prac { background: linear-gradient(160deg, #FFF8E0, var(--sun-soft)); }
 .prac__phone { --rim: var(--sun); }
 .vac__halo { opacity: 0.45; }
+
+/* Shorter card copy on phones */
+.t-short { display: none; }
+@media (max-width: 767px) {
+  .t-long { display: none; }
+  .t-short { display: inline; }
+}
