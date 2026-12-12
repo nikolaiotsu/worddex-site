@@ -1535,3 +1535,101 @@ html[lang="ko"] .hero h1 { word-break: keep-all; }
   from { stroke-dasharray: 70 100; }
   to   { stroke-dasharray: 55 100; }
 }
+
+/* ── "Learn from your own life": Flag chat + topic chips ── */
+.chat {
+  position: relative;
+  container-type: inline-size;
+  width: 100%;
+  max-width: 400px;
+  justify-self: center;
+  padding: 7cqw 0 0;
+  border-radius: var(--radius);
+  background: linear-gradient(160deg, var(--mint-soft, #D9F7EF), var(--sky-soft));
+  overflow: hidden;
+  aspect-ratio: 400 / 330;
+  display: flex;
+  align-items: flex-end;
+}
+
+.chat__phone {
+  display: block;
+  width: 58%;
+  height: auto;
+  margin-left: 5%;
+  border-radius: 6cqw 6cqw 0 0;
+  box-shadow: 0 3cqw 7cqw rgba(10, 22, 40, 0.25);
+  aspect-ratio: 440 / 560;
+  object-fit: cover;
+  object-position: top;
+}
+
+.chat__topics {
+  position: absolute;
+  right: 3%;
+  top: 12%;
+  width: 34%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 3.2cqw;
+  justify-items: end;
+}
+
+.chat__topics li {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 3.2cqw;
+  color: var(--ink);
+  background: #fff;
+  padding: 1.8cqw 3cqw 2cqw;
+  border-radius: 99px;
+  box-shadow: 0 1.1cqw 0 #E3EAF2, 0 2cqw 4cqw rgba(10, 22, 40, 0.08);
+  white-space: nowrap;
+  transform: rotate(var(--r));
+}
+
+.chat__badge {
+  position: absolute;
+  right: 6%;
+  bottom: 9%;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 3.8cqw;
+  color: #fff;
+  background: var(--mint-deep);
+  padding: 2.2cqw 4cqw 2.4cqw;
+  border-radius: 99px;
+  box-shadow: 0 1.2cqw 0 #0B7563;
+  transform: rotate(-3deg);
+}
+
+.chat__badge b { color: var(--spark); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .chat__topics li { animation: chat-bob 3.6s ease-in-out infinite; }
+  .chat__topics li:nth-child(2) { animation-delay: -0.9s; }
+  .chat__topics li:nth-child(3) { animation-delay: -1.8s; }
+  .chat__topics li:nth-child(4) { animation-delay: -2.7s; }
+}
+
+@keyframes chat-bob {
+  50% { transform: rotate(var(--r)) translateY(-1.2cqw); }
+}
+
+/* Comic-style phone frame, like the App Store screenshots:
+   dark bezel inside a thick coloured rim with an ink outline */
+.chat__phone,
+.prac__phone {
+  box-sizing: border-box;
+  border: 2.2cqw solid #0A1628;
+  border-bottom: 0;
+  border-radius: 8cqw 8cqw 0 0;
+  box-shadow:
+    0 0 0 2.6cqw var(--rim, var(--sun)),
+    0 0 0 3.3cqw #0A1628,
+    0 3cqw 6cqw rgba(10, 22, 40, 0.22);
+}
+.chat__phone { --rim: var(--sun); margin-top: 3.3cqw; }
+.prac__phone { --rim: var(--tangerine); }
