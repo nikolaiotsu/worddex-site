@@ -190,80 +190,21 @@
             <h3>Scan it. Get a lesson.</h3>
             <p>Point your camera at a menu, sign, or manga page. One scan becomes a full lesson: fill-in-the-blank exercises, review cards, explanations, and speaking and listening practice. Spaced review brings it back until it sticks.</p>
           </div>
-          <div class="burst" aria-label="One scan of a page turns into a lesson, review cards, an explanation, and speaking and listening practice" role="img">
-            <div class="burst__glow" aria-hidden="true"></div>
-            <svg class="burst__rays" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-              <path d="M50 50 L4 6 M50 50 L96 8 M50 50 L100 52 M50 50 L94 96 M50 50 L6 94 M50 50 L0 50 M50 50 L50 0 M50 50 L50 100"/>
-            </svg>
-            <div class="burst__phone" aria-hidden="true">
-              <div class="burst__screen">
-                <div class="burst__page">
-                  <span>あなたの</span><span>世界全体が、</span><span>あなたの</span><span class="hl">教科書。</span>
-                </div>
-                <i class="burst__corner c1"></i><i class="burst__corner c2"></i><i class="burst__corner c3"></i><i class="burst__corner c4"></i>
-                <i class="burst__beam"></i>
-              </div>
-              <div class="burst__shutter"></div>
-            </div>
-            <div class="bcard bcard--lesson" aria-hidden="true">
-              <b class="bcard__tag">Lesson</b>
-              <p class="bcard__q">Select the missing word</p>
-              <p class="bcard__sent jp">あなたの世界全体が、あなたの<span class="blank"></span>。</p>
-              <span class="opt ok"><i>1</i><span class="jp">教科書</span></span><span class="opt"><i>2</i><span class="jp">先生</span></span><span class="opt"><i>3</i><span class="jp">宿題</span></span>
-            </div>
-            <div class="bcard bcard--review" aria-hidden="true">
-              <b class="bcard__tag">Review card</b>
-              <p class="bcard__big jp">教科書</p>
-              <p class="bcard__sub">きょうかしょ · textbook</p>
-            </div>
-            <div class="bcard bcard--explain" aria-hidden="true">
-              <b class="bcard__tag">Explanation</b>
-              <p class="bcard__sub"><span class="jp chip">が</span> marks the subject: <em>your whole world</em> is the textbook.</p>
-            </div>
-            <div class="bcard bcard--speak" aria-hidden="true">
-              <b class="bcard__tag">Speaking</b>
-              <div class="bcard__row"><span class="mic">●</span><span class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
-            </div>
-            <div class="bcard bcard--listen" aria-hidden="true">
-              <b class="bcard__tag">Listening</b>
-              <div class="bcard__row"><span class="play">▶</span><span class="bcard__sub">Listen &amp; choose</span></div>
-            </div>
-            <i class="spark s1" aria-hidden="true">✦</i><i class="spark s2" aria-hidden="true">✦</i><i class="spark s3" aria-hidden="true">✦</i><i class="spark s4" aria-hidden="true">✦</i>
-          </div>
-        </article>
-        <article class="fix fix--reverse" data-tone="mint">
-          <div class="fix__text">
-            <p class="fix__problem"><span>Problem</span>Apps teach someone else's word list.</p>
-            <h3>Learn from your own life.</h3>
-            <p>Type any topic, like "ordering coffee" or "dinosaurs," or shake your phone for a lesson built from your interests. Every word you learn is saved in your Personal Dex.</p>
-          </div>
-          <div class="vac" role="img" aria-label="A phone scans a magazine article with photos, and real-world words get pulled in and come out as review cards, a matching game, and speaking and listening practice">
+          <div class="vac" role="img" aria-label="A phone scans a magazine article, and lesson, speaking, review card, matching and listening activities pop out around it">
             <svg class="vac__scene" viewBox="0 0 460 423" aria-hidden="true">
               <defs>
                 <linearGradient id="vBg" x1="0" y1="0" x2="1" y2="1">
                   <stop offset="0" stop-color="#DDF1FC"/><stop offset="0.55" stop-color="#FFF4D1"/><stop offset="1" stop-color="#FFE6D4"/>
                 </linearGradient>
-                <linearGradient id="vPull" x1="0" y1="0" x2="1" y2="0">
-                  <stop offset="0" stop-color="#2AD4FF" stop-opacity="0"/><stop offset="1" stop-color="#2AD4FF" stop-opacity="0.55"/>
-                </linearGradient>
+                <radialGradient id="vHalo" cx="0.5" cy="0.5" r="0.5">
+                  <stop offset="0" stop-color="#FFE566" stop-opacity="0.9"/><stop offset="1" stop-color="#FFE566" stop-opacity="0"/>
+                </radialGradient>
                 <clipPath id="vScreen"><rect x="-58" y="-128" width="116" height="262" rx="18"/></clipPath>
               </defs>
               <rect width="460" height="423" fill="url(#vBg)"/>
-              <!-- faint street in the background -->
-              <g opacity="0.55">
-                <rect x="0" y="300" width="460" height="123" fill="#CDEFE3"/>
-                <rect x="10" y="190" width="70" height="112" rx="8" fill="#FFE6D4"/>
-                <rect x="88" y="214" width="58" height="88" rx="8" fill="#DDF1FC"/>
-                <rect x="330" y="200" width="60" height="102" rx="8" fill="#DDF1FC"/>
-                <rect x="396" y="176" width="64" height="126" rx="8" fill="#FFE6D4"/>
-              </g>
-              <!-- pull stream into the phone -->
-              <path class="vac__beam" d="M0 110 L176 214 L176 262 L0 380 Z" fill="url(#vPull)"/>
-              <g class="vac__speed" stroke="#fff" stroke-width="3.5" stroke-linecap="round">
-                <path d="M30 150 L150 220"/><path d="M20 245 L150 240"/><path d="M36 336 L150 262"/>
-              </g>
+              <circle class="vac__halo" cx="230" cy="230" r="170" fill="url(#vHalo)"/>
               <!-- phone, close up -->
-              <g transform="translate(232 268) rotate(-6)">
+              <g transform="translate(230 270) rotate(-4)">
                 <rect x="-74" y="-150" width="148" height="320" rx="30" fill="#0A1628"/>
                 <rect x="-70" y="-146" width="140" height="312" rx="27" fill="#1B2638"/>
                 <g clip-path="url(#vScreen)">
@@ -295,28 +236,40 @@
                 <rect x="-22" y="-140" width="44" height="8" rx="4" fill="#0A1628"/>
               </g>
             </svg>
-            <!-- real-world words being pulled in -->
-            <span class="vin vin--orange" style="--sx:12%;--sy:26%;--d:0s"><b class="jp">駅</b>station</span>
-            <span class="vin vin--mint" style="--sx:11%;--sy:55%;--d:1s"><b class="jp">カフェ</b>café</span>
-            <span class="vin vin--sky" style="--sx:13%;--sy:84%;--d:2s"><b class="jp">出口</b>exit</span>
-            <!-- activities coming out -->
-            <div class="vout vout--review" style="--o:0">
+            <div class="vout vout--lesson" style="--o:0;--fx:22cqw">
+              <b class="vtag">Lesson</b>
+              <p class="vq">Select the missing word</p>
+              <p class="vsent jp"><span class="vblank"></span>が見ごろを<br>むかえています。</p>
+              <span class="vopt ok"><i>1</i><span class="jp">紅葉</span></span><span class="vopt"><i>2</i><span class="jp">桜</span></span><span class="vopt"><i>3</i><span class="jp">雪</span></span>
+            </div>
+            <div class="vout vout--speak" style="--o:3;--fx:22cqw">
+              <b class="vtag">Speaking</b>
+              <div class="vrow"><span class="vmic">●</span><span class="vwave"><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+            </div>
+            <div class="vout vout--review" style="--o:1;--fx:-22cqw">
               <b class="vtag">Review card</b>
               <p class="vbig jp">紅葉</p>
               <p class="vsub">こうよう · autumn leaves</p>
             </div>
-            <div class="vout vout--match" style="--o:1">
+            <div class="vout vout--match" style="--o:2;--fx:-22cqw">
               <b class="vtag">Match</b>
               <div class="vgrid"><span class="jp on">秋</span><span>temple</span><span class="jp">お寺</span><span class="on">autumn</span></div>
             </div>
-            <div class="vout vout--speak" style="--o:2">
-              <b class="vtag">Speaking</b>
-              <div class="vrow"><span class="vmic">●</span><span class="vwave"><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
-            </div>
-            <div class="vout vout--listen" style="--o:3">
+            <div class="vout vout--listen" style="--o:4;--fx:-22cqw">
               <b class="vtag">Listening</b>
               <div class="vrow"><span class="vplay">▶</span><span class="vsub">Listen &amp; choose</span></div>
             </div>
+          </div>
+        </article>
+        <article class="fix fix--reverse" data-tone="mint">
+          <div class="fix__text">
+            <p class="fix__problem"><span>Problem</span>Apps teach someone else's word list.</p>
+            <h3>Learn from your own life.</h3>
+            <p>Type any topic, like "ordering coffee" or "dinosaurs," or shake your phone for a lesson built from your interests. Every word you learn is saved in your Personal Dex.</p>
+          </div>
+          <div class="fix__shot">
+            <img src="/assets/screens/en-02-400.webp" width="472" height="1024" alt="Lessons for job interviews, travel, and ordering coffee" loading="lazy" decoding="async">
+          </div>
           </div>
         </article>
         <article class="fix" data-tone="sky">
@@ -450,7 +403,7 @@
   <script>
     (function () {
       if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-      [['.burst', 'burst'], ['.vac', 'vac']].forEach(function (pair) {
+      [['.vac', 'vac']].forEach(function (pair) {
         var b = document.querySelector(pair[0]);
         if (!b) return;
         b.classList.add(pair[1] + '--armed');
