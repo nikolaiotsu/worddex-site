@@ -1356,7 +1356,7 @@ html[lang="ko"] .hero h1 { word-break: keep-all; }
   position: relative;
   container-type: inline-size;
   width: 100%;
-  max-width: 360px;
+  max-width: 460px;
   aspect-ratio: 1 / 0.92;
   justify-self: center;
   border-radius: var(--radius);
@@ -1571,7 +1571,7 @@ html[lang="ko"] .hero h1 { word-break: keep-all; }
 .wave i:nth-child(4) { height: 95%; } .wave i:nth-child(5) { height: 60%; }
 .wave i:nth-child(6) { height: 80%; } .wave i:nth-child(7) { height: 35%; }
 
-.bcard--lesson  { --tag-bg: var(--mint-soft); --tag-ink: var(--mint-deep); --r: -6deg; left: 3%;  top: 4%;  width: 35%; --fx: 34cqw; --fy: 30cqw; }
+.bcard--lesson  { --tag-bg: var(--mint-soft); --tag-ink: var(--mint-deep); --r: -6deg; left: 4%;  top: 6%;  width: 30%; --fx: 34cqw; --fy: 30cqw; }
 .bcard--review  { --tag-bg: var(--sun-soft);  --tag-ink: #9A5B00;           --r: 7deg;  right: 4%; top: 6%;  width: 30%; --fx: -32cqw; --fy: 28cqw; }
 .bcard--explain { --tag-bg: var(--tangerine-soft); --tag-ink: #B85A15;      --r: -3deg; right: 3%; top: 44%; width: 33%; --fx: -30cqw; --fy: 2cqw; }
 .bcard--speak   { --tag-bg: rgba(229, 57, 53, 0.12); --tag-ink: #C62828;   --r: 5deg;  left: 5%;  bottom: 7%; width: 31%; --fx: 32cqw; --fy: -26cqw; }
@@ -1635,3 +1635,11 @@ html[lang="ko"] .hero h1 { word-break: keep-all; }
   .bcard, .spark, .burst__glow, .burst__rays { transition: none !important; }
   .burst__beam, .burst__phone { animation: none !important; }
 }
+
+/* lesson card: compact */
+.bcard--lesson { gap: 0.9cqw; padding: 2cqw 2.2cqw; }
+.bcard--lesson .bcard__q { font-size: 2.4cqw; }
+.bcard--lesson .bcard__sent { font-size: 2.3cqw; line-height: 1.45; }
+.bcard--lesson .blank { width: 5.5cqw; height: 2.6cqw; }
+.bcard--lesson .opt { padding: 0.7cqw 1.4cqw; font-size: 2.2cqw; border-bottom-width: 0.6cqw; border-radius: 1.6cqw; }
+.bcard--lesson .opt i { width: 3cqw; height: 3cqw; font-size: 1.7cqw; }
