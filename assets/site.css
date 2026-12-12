@@ -1473,3 +1473,65 @@ html[lang="ko"] .hero h1 { word-break: keep-all; }
 }
 
 
+
+/* ── "Practice before it happens": review card + timer ── */
+.prac {
+  position: relative;
+  container-type: inline-size;
+  width: 100%;
+  max-width: 400px;
+  justify-self: center;
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  align-items: center;
+  gap: 4cqw;
+  padding: 6cqw 6cqw 0;
+  border-radius: var(--radius);
+  background: linear-gradient(160deg, var(--sky-soft), var(--sun-soft));
+  overflow: hidden;
+}
+
+.prac__phone {
+  width: 100%;
+  height: auto;
+  border-radius: 6cqw 6cqw 0 0;
+  box-shadow: 0 3cqw 7cqw rgba(10, 22, 40, 0.22);
+  align-self: end;
+  aspect-ratio: 400 / 660;
+  object-fit: cover;
+  object-position: top;
+}
+
+.prac__timer {
+  display: grid;
+  justify-items: center;
+  gap: 3cqw;
+  padding-bottom: 6cqw;
+}
+
+.prac__timer svg { width: 100%; max-width: 40cqw; height: auto; filter: drop-shadow(0 1.6cqw 0 rgba(10, 22, 40, 0.12)); }
+
+.prac__label {
+  font-family: var(--font-display);
+  font-size: 3.6cqw;
+  font-weight: 800;
+  color: var(--ink);
+  background: #fff;
+  padding: 1.4cqw 3cqw 1.6cqw;
+  border-radius: 99px;
+  box-shadow: 0 1cqw 0 #E3EAF2;
+  white-space: nowrap;
+}
+
+.prac__label b { color: #C9621F; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .prac__hand { animation: prac-tick 4s steps(8) infinite; transform-origin: 60px 76px; transform-box: view-box; }
+  .prac__ring { animation: prac-ring 4s linear infinite; }
+}
+
+@keyframes prac-tick { to { transform: rotate(360deg); } }
+@keyframes prac-ring {
+  from { stroke-dasharray: 70 100; }
+  to   { stroke-dasharray: 55 100; }
+}
