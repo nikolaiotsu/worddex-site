@@ -1618,18 +1618,17 @@ html[lang="ko"] .hero h1 { word-break: keep-all; }
   50% { transform: rotate(var(--r)) translateY(-1.2cqw); }
 }
 
-/* Comic-style phone frame, like the App Store screenshots:
-   dark bezel inside a thick coloured rim with an ink outline */
+/* Phone frame, Duolingo-style: one thick rim in a deeper shade of the panel colour */
 .chat__phone,
 .prac__phone {
   box-sizing: border-box;
-  border: 2.2cqw solid #0A1628;
+  border: 2.8cqw solid var(--rim);
   border-bottom: 0;
   border-radius: 8cqw 8cqw 0 0;
-  box-shadow:
-    0 0 0 2.6cqw var(--rim, var(--sun)),
-    0 0 0 3.3cqw #0A1628,
-    0 3cqw 6cqw rgba(10, 22, 40, 0.22);
+  box-shadow: none;
 }
-.chat__phone { --rim: var(--sun); margin-top: 3.3cqw; }
-.prac__phone { --rim: var(--tangerine); }
+.chat { background: linear-gradient(160deg, #E4FAF3, var(--mint-soft)); }
+.chat__phone { --rim: #4FD1B4; }
+.prac { background: linear-gradient(160deg, #FFF8E0, var(--sun-soft)); }
+.prac__phone { --rim: var(--sun); }
+.vac__halo { opacity: 0.45; }
