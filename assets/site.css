@@ -1647,3 +1647,19 @@ html[lang="ko"] .hero h1 { word-break: keep-all; }
   color: var(--muted, #6B7280);
 }
 .faq-header .updated { text-align: inherit; }
+
+/* ── CJK line breaking ──
+   Korean: break only at spaces between words.
+   Japanese: short text (headings, labels) breaks only at BudouX phrase
+   boundaries, marked with <wbr> at build time (class .bx). Body text keeps
+   normal character breaking, which is standard for Japanese. */
+html[lang="ko"] body {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+html[lang="ja"] .bx {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+html[lang="ja"] body { line-break: strict; }
+h1, h2, h3 { text-wrap: balance; }
