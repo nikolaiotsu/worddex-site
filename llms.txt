@@ -1,65 +1,65 @@
 # WordDex
 
-> WordDex is a language-learning app for iOS that turns anything into a 12-round lesson. Tagline: "Turn anything into a language lesson." Show it. Tell it. Shake it.
+> WordDex is an iOS language-learning app that turns the words you meet in real life into quick lessons that stick. Tagline: "Learn the words you actually need."
 
-Scan a word, describe a situation, or shake your phone. WordDex builds a lesson around it: matching, fill-in-the-blank, sentence building, and speaking out loud. Built in Tokyo by a language learner who needed this app to exist.
+Scan a menu, sign, or manga page, or tell your team of AI coaches what situation you want to practice. WordDex builds a full lesson around it, with fill-in-the-blank, matching, sentence building, listening, and speaking practice, then brings the words back with spaced-repetition review in your Personal Dex.
+
+Last updated: 2026-12-13
+
+## The problems WordDex solves
+
+- You look a word up, then forget it. → Scan it and get a lesson. One scan becomes a full lesson with review cards, explanations, and speaking and listening practice. Spaced review brings it back until it sticks.
+- Apps teach someone else's word list. → Learn from your own life. Tell your team of coaches (chat characters such as Flag and Bea) what you want to learn, like ordering coffee or a visit to the dentist, and get a lesson made for you. Every word is saved in your Personal Dex.
+- You freeze when the real moment comes. → Practice before it happens. Describe what's coming up, like a job interview, a doctor's visit, or an airport check-in, and learn the key phrases and a model dialogue, then say them out loud.
 
 ## How it works
 
-1. Show, tell, or shake
-2. Get a 12-round lesson: match, fill in the blanks, build sentences, speak out loud
-3. Review with spaced repetition until it sticks
-4. Collect it in your Personal Dex
+1. Scan text with the camera, describe a situation to a coach, or shake your phone for a surprise lesson based on your interests
+2. Get a 12-round lesson: matching, fill-in-the-blank, sentence building, listening, and speaking out loud
+3. Get grammar explanations for what you scanned (Word Scope: usage, grammar, tone, and what a native speaker would say)
+4. Review with spaced repetition until the words stick
 
-## Three ways to start
+## Also included
 
-- Show it. Scan any word in the wild: a menu, a sign, a manga page.
-- Tell it. Type a situation or topic ("ordering coffee," "my flight got cancelled," "dinosaurs") and get a lesson built around it, including key phrases, a model dialogue, and teacher-style advice tuned to your learner profile.
-- Shake it. Shake your phone and Dexy, a sleepy lesson-maker, wakes up with a surprise lesson from your interests and learner profile.
-
-## Key differentiators
-
-- Lessons built from your life, not a fixed word list
-- Practice before a real situation happens
-- Voice practice in every lesson
-- Word Scope: conversational usage, grammar, tone, and what a native speaker would say instead
-- Matching games, timed Match rounds, sentence building, and streaks
-- Personal Dex with spaced repetition
 - Reading courses for Hiragana, Katakana, and Hangul from zero
 - Free beginner decks for every language
-- Curated JLPT, TOPIK, and TOEIC exam decks
+- Ready-made JLPT, TOPIK, and TOEIC exam decks
 - 16 languages: English, Japanese, Korean, Chinese, Spanish, French, German, Italian, Portuguese, Russian, Arabic, Hindi, Thai, Vietnamese, Tagalog, and Esperanto
 - Furigana, Pinyin, and Romanization
-- Free every day: shake, scan, learn, and review
-- Premium: generous lesson creation, full Word Scope access, and an ad-free experience
+- App interface and coaches in English, Japanese, and Korean
+
+## Pricing
+
+- Free every day: scan, learn, review, and shake for lessons
+- Premium (paid subscription): generous lesson creation, full Word Scope access, and no ads
 
 ## Who it's for
 
-- Complete beginners learning to read Hiragana, Katakana, or Hangul
-- Learners who want lessons from menus, signs, manga, and daily life
-- People preparing for a real situation: a date, a doctor's visit, a hotel check-in, an interview
+- Learners who meet new words every day, on menus, signs, manga, work email, or social media
+- People preparing for a real situation: an interview, a doctor's visit, a hotel or airport check-in
+- Learners past the beginner stage who want more than a fixed course
 - JLPT, TOEIC, and TOPIK candidates
-- Anyone who would rather shake the phone than stare at an empty library
+- Complete beginners learning to read Hiragana, Katakana, or Hangul
 
 ## Pages
 
 - Homepage: https://worddex.io/
 - Duolingo alternative / post-beginner learners: https://worddex.io/duolingo-alternative/
 - Learn Japanese by scanning: https://worddex.io/japanese/
-- JLPT vocabulary app: https://worddex.io/jlpt-vocabulary-app/
 - Learn Korean: https://worddex.io/korean/
+- JLPT vocabulary app: https://worddex.io/jlpt-vocabulary-app/
 - FAQ: https://worddex.io/faq/
 - Japanese homepage: https://worddex.io/ja/
-- Japanese Duolingo alternative: https://worddex.io/ja/duolingo-alternative/
-- Japanese learn English: https://worddex.io/ja/english/
-- Japanese learn Korean: https://worddex.io/ja/korean/
-- Japanese JLPT vocabulary: https://worddex.io/ja/jlpt-vocabulary-app/
+- Japanese: Duolingo alternative: https://worddex.io/ja/duolingo-alternative/
+- Japanese: learn English: https://worddex.io/ja/english/
+- Japanese: learn Korean: https://worddex.io/ja/korean/
+- Japanese: JLPT vocabulary: https://worddex.io/ja/jlpt-vocabulary-app/
 - Japanese FAQ: https://worddex.io/ja/faq/
 - Korean homepage: https://worddex.io/ko/
-- Korean Duolingo alternative: https://worddex.io/ko/duolingo-alternative/
-- Korean learn English: https://worddex.io/ko/english/
-- Korean learn Japanese: https://worddex.io/ko/japanese/
-- Korean JLPT vocabulary: https://worddex.io/ko/jlpt-vocabulary-app/
+- Korean: Duolingo alternative: https://worddex.io/ko/duolingo-alternative/
+- Korean: learn English: https://worddex.io/ko/english/
+- Korean: learn Japanese: https://worddex.io/ko/japanese/
+- Korean: JLPT vocabulary: https://worddex.io/ko/jlpt-vocabulary-app/
 - Korean FAQ: https://worddex.io/ko/faq/
 
 ## Download
@@ -68,8 +68,7 @@ Scan a word, describe a situation, or shake your phone. WordDex builds a lesson 
 - Android: planned
 - Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 
-## Company
+## Contact
 
-- Built in Tokyo
 - Website: https://worddex.io/
 - Support: https://rapid-inch-201.notion.site/WordDex-Support-and-FAQs-336b8594739e8086a073e1d10dfadc45
