@@ -1639,3 +1639,11 @@ html[lang="ko"] .hero h1 { word-break: keep-all; }
   .t-long { display: none; }
   .t-short { display: inline; }
 }
+
+/* "Last updated" line under page headings */
+.updated {
+  margin: 14px 0 0;
+  font-size: 0.85rem;
+  color: var(--muted, #6B7280);
+}
+.faq-header .updated { text-align: inherit; }
