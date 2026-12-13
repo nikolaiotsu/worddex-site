@@ -29,9 +29,8 @@
 <meta name="twitter:description" content="Stop forgetting the words you look up. WordDex turns the language in your real life into lessons that stick.">
 <meta name="twitter:image" content="https://worddex.io/assets/og.png">
 <title>WordDex — Learn the words you actually need</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/dm-sans/rP2Hp2ywxg089UriCZOIHQ.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/nunito/XRXV3I6Li01BKofINeaB.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script type="application/ld+json">
 {
@@ -50,22 +49,48 @@
       "priceCurrency": "USD",
       "description": "Free every day: shake, scan, learn, and review"
     }
-  ]
+  ],
+  "publisher": {
+    "@id": "https://worddex.io/#organization"
+  }
 }
 </script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Organization",
+  "@id": "https://worddex.io/#organization",
   "name": "WordDex",
   "url": "https://worddex.io/",
-  "logo": "https://worddex.io/assets/mascot.png",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://worddex.io/assets/mascot.png",
+    "width": 750,
+    "height": 750
+  },
   "sameAs": [
     "https://apps.apple.com/us/app/worddex/id6752800274",
     "https://www.tiktok.com/@worddexeng",
     "https://www.instagram.com/worddexenglish",
     "https://www.youtube.com/@WordDexLanguages"
   ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://worddex.io/#website",
+  "name": "WordDex",
+  "url": "https://worddex.io/",
+  "inLanguage": [
+    "en",
+    "ja",
+    "ko"
+  ],
+  "publisher": {
+    "@id": "https://worddex.io/#organization"
+  }
 }
 </script>
 </head>
@@ -113,7 +138,7 @@
                 <span class="sparkle" style="--x:0.08;--y:0.02;--sz:4px;--delay:300ms;--dur:1.35s;--dx:2px;--dy:-4px;--rot:45deg;--spark-color:#FFE566"></span>
                 <span class="sparkle" style="--x:0.95;--y:0.90;--sz:5px;--delay:700ms;--dur:1.58s;--dx:3px;--dy:3px;--rot:-45deg;--spark-color:#2AD4FF"></span>
               </div>
-              <img src="/assets/mascot.png" alt="" class="mascot-img" width="150" height="150" loading="eager" decoding="async">
+              <img src="/assets/mascot-300.webp" alt="" class="mascot-img" width="150" height="150" loading="eager" decoding="async">
             </div>
           </div>
         </div>
