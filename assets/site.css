@@ -1479,13 +1479,13 @@ html[lang="ko"] .hero h1 { word-break: keep-all; }
   position: relative;
   container-type: inline-size;
   width: 100%;
-  max-width: 400px;
+  max-width: 460px;
   justify-self: center;
   display: grid;
-  grid-template-columns: 1.25fr 1fr;
+  grid-template-columns: 1.55fr 1fr;
   align-items: center;
-  gap: 4cqw;
-  padding: 6cqw 6cqw 0;
+  gap: 14px;
+  padding: 30px 22px 0 30px;
   border-radius: var(--radius);
   background: linear-gradient(160deg, var(--sky-soft), var(--sun-soft));
   overflow: hidden;
@@ -1497,7 +1497,7 @@ html[lang="ko"] .hero h1 { word-break: keep-all; }
   border-radius: 6cqw 6cqw 0 0;
   box-shadow: 0 3cqw 7cqw rgba(10, 22, 40, 0.22);
   align-self: end;
-  aspect-ratio: 400 / 660;
+  aspect-ratio: 400 / 600;
   object-fit: cover;
   object-position: top;
 }
