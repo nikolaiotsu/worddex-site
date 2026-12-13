@@ -68,6 +68,13 @@ Last updated: 2026-12-13
 - Android: planned
 - Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 
+## Official profiles
+
+- App Store: https://apps.apple.com/us/app/worddex/id6752800274
+- TikTok: https://www.tiktok.com/@worddexeng
+- Instagram: https://www.instagram.com/worddexenglish
+- YouTube: https://www.youtube.com/@WordDexLanguages
+
 ## Contact
 
 - Website: https://worddex.io/

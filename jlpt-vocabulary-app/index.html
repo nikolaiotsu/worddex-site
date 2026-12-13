@@ -21,9 +21,8 @@
 <meta name="twitter:description" content="Pre-loaded JLPT decks plus lessons from words you scan in daily life. Full 12-round practice for every word.">
 <meta name="twitter:image" content="https://worddex.io/assets/og.png">
 <title>WordDex — JLPT vocabulary app with real-world practice</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/dm-sans/rP2Hp2ywxg089UriCZOIHQ.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/nunito/XRXV3I6Li01BKofINeaB.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script type="application/ld+json">
 {
@@ -36,9 +35,10 @@
   "mainEntityOfPage": "https://worddex.io/jlpt-vocabulary-app/",
   "image": "https://worddex.io/assets/og.png",
   "datePublished": "2026-08-13",
-  "dateModified": "2026-10-15",
+  "dateModified": "2026-12-13",
   "author": {
     "@type": "Organization",
+    "@id": "https://worddex.io/#organization",
     "name": "WordDex",
     "url": "https://worddex.io/",
     "logo": {
@@ -48,6 +48,7 @@
   },
   "publisher": {
     "@type": "Organization",
+    "@id": "https://worddex.io/#organization",
     "name": "WordDex",
     "url": "https://worddex.io/",
     "logo": {
@@ -113,29 +114,44 @@
     <div class="container">
       <p class="eyebrow">JLPT preparation</p>
       <h1>JLPT vocabulary prep that goes beyond flashcards</h1>
-      <p class="lead">WordDex combines pre-loaded JLPT decks with real-world scanning — so your exam vocabulary and the words you encounter in daily life both get full 12-round lessons in one place.</p>
-      <p class="updated" data-geo="1"><time datetime="2026-10-15">Last updated October 15, 2026</time></p>
+      <p class="lead">WordDex is an iOS language-learning app that helps you save, review, and deepen your understanding of the words you meet in real life. For the JLPT, it turns every word into a full 12-round lesson, not just a flashcard, and combines pre-loaded JLPT decks with real-world scanning, so your exam vocabulary and the words you meet in daily life end up in one Personal Dex with spaced-repetition review.</p>
+      <p class="updated" data-geo="1"><time datetime="2026-12-13">Last updated December 13, 2026</time></p>
     </div>
   </section>
 
   <article class="prose">
-    <h2>The vocabulary gap in JLPT study</h2>
-    <p>JLPT preparation usually means one of two things: grinding through word lists or drilling flashcards until your hand hurts. Both work, to a point. But memorizing a definition is not the same as being able to recognize a word in a reading passage, use it in a sentence, or recall it under exam pressure.</p>
+    <h2>Why isn't flashcard study enough for the JLPT?</h2>
+    <p>Because memorizing a definition is not the same as recognizing a word in a reading passage, using it in a sentence, or recalling it under exam pressure. JLPT preparation usually means grinding through word lists or drilling flashcards until your hand hurts. Both work, to a point, but they mostly train the first skill.</p>
     <p>WordDex approaches JLPT vocabulary differently. Every word — whether from a pre-loaded deck or scanned from a menu, sign, or manga page — gets a complete 12-round lesson. You practice meaning, context, sentence building, and speaking. The word then joins your Dex, where spaced repetition brings it back at optimal intervals.</p>
     <p>This means you are not just collecting definitions. You are building active vocabulary — words you can actually use and recognize when they appear on the test or in real text.</p>
+    <div class="compare-wrap">
+      <table class="compare-table">
+        <caption>Word lists and flashcards vs. WordDex lessons</caption>
+        <thead>
+          <tr><th scope="col"></th><th scope="col">Word lists and flashcards</th><th scope="col">WordDex lessons</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">What you practice</th><td>Recalling a definition</td><td>Meaning, reading, fill-in-the-blank, sentence building, and speaking</td></tr>
+          <tr><th scope="row">Where words come from</th><td>A fixed list</td><td>JLPT decks plus words you scan from real Japanese</td></tr>
+          <tr><th scope="row">Time per word</th><td>A few seconds per card</td><td>12 short rounds</td></tr>
+          <tr><th scope="row">Review</th><td>Repeating the cards, often with spaced repetition</td><td>Spaced repetition in your Personal Dex, after a full lesson</td></tr>
+          <tr><th scope="row">Best for</th><td>Checking many words quickly</td><td>Making words stick so you can use them</td></tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h2>Pre-loaded JLPT decks by level</h2>
-    <p>WordDex includes curated JLPT vocabulary decks organized by level, with topics grouped to match how learners typically study. Free beginner decks and a Hiragana and Katakana reading course are there if you are not ready for exam lists yet.</p>
+    <h2>Does WordDex have JLPT decks for each level?</h2>
+    <p>Yes. WordDex includes curated JLPT vocabulary decks organized by level, with topics grouped to match how learners typically study. Free beginner decks and a Hiragana and Katakana reading course are there if you are not ready for exam lists yet.</p>
     <p>Each deck word opens the same lesson format as a scanned word: 12 rounds of interactive practice covering multiple skills. There is no separate "deck mode" and "scan mode" — it is all one system, one Dex, one review schedule.</p>
-    <p>Whether you are working toward N5, N4, N3, or higher, the decks give you structured coverage. You can also describe a situation you expect on the test or in Japan, or shake your phone and let Dexy build a lesson from your learner profile.</p>
+    <p>Whether you are working toward N5, N4, N3, or higher, the decks give you structured coverage. You can also tell your team of coaches about a situation you expect on the test or in Japan, or shake your phone and let Dexy build a lesson from your learner profile.</p>
 
-    <h2>Real-world words alongside exam vocabulary</h2>
-    <p>Here is what most JLPT apps miss: the test includes vocabulary you will never find in a deck. Reading sections use words in context. Listening sections use natural speech. And the vocabulary that appears most often in real Japanese — on signs, in conversations, in media — may not match your deck order.</p>
+    <h2>Why learn real-world words alongside JLPT vocabulary?</h2>
+    <p>Because the test includes vocabulary you will never find in a deck, and most JLPT apps miss this. Reading sections use words in context. Listening sections use natural speech. And the vocabulary that appears most often in real Japanese — on signs, in conversations, in media — may not match your deck order.</p>
     <p>WordDex lets you scan any Japanese text and turn encountered words into lessons that live alongside your deck vocabulary. Your Dex becomes a combined record of structured study and real-world exposure. On exam day, you are not just recalling words from a list — you have practiced them in multiple contexts.</p>
     <p>This dual approach is especially valuable from N3 upward, where the gap between textbook Japanese and native text becomes most noticeable. Deck study gives you breadth; scanning gives you the words that textbooks and apps tend to skip.</p>
 
-    <h2>What a JLPT lesson looks like</h2>
-    <p>When you select a word from a JLPT deck or scan one from real text, WordDex automatically builds a lesson with rounds like these:</p>
+    <h2>What does a JLPT lesson in WordDex look like?</h2>
+    <p>It is 12 short rounds built around one word. When you select a word from a JLPT deck or scan one from real text, WordDex automatically builds a lesson with rounds like these:</p>
     <ul>
       <li><strong>Meaning recognition</strong> — match the word to its English definition</li>
       <li><strong>Reading practice</strong> — see furigana and confirm pronunciation</li>
@@ -145,16 +161,16 @@
     </ul>
     <p>Twelve rounds may sound like a lot for one word, but each round takes seconds and reinforces the word from a different angle. By the end, you have done substantially more than flip a flashcard — you have practiced recognition, production, and context.</p>
 
-    <h2>Spaced repetition in your Dex</h2>
-    <p>After completing a lesson, the word enters your personal Dex. WordDex uses spaced repetition to schedule reviews — bringing words back just before you are likely to forget them. This is the same principle behind effective flashcard systems, but applied to words you have already practiced deeply through full lessons.</p>
+    <h2>How does WordDex review JLPT words?</h2>
+    <p>With spaced repetition. After completing a lesson, the word enters your personal Dex. WordDex uses spaced repetition to schedule reviews — bringing words back just before you are likely to forget them. This is the same principle behind effective flashcard systems, but applied to words you have already practiced deeply through full lessons.</p>
     <p>Your Dex shows your growing collection: deck words, scanned words, and everything in between. Over weeks and months, it becomes a visual record of your JLPT preparation — and a resource you can review anytime, not just during dedicated study sessions.</p>
 
-    <h2>JLPT plus TOEIC and TOPIK</h2>
-    <p>WordDex is not only for Japanese learners. The same lesson system is available for curated TOEIC (English) and TOPIK (Korean) decks. If you are studying multiple languages or preparing for multiple exams, everything lives in one app with the same workflow.</p>
+    <h2>Does WordDex also cover TOEIC and TOPIK?</h2>
+    <p>Yes. WordDex is not only for Japanese learners. The same lesson system is available for curated TOEIC (English) and TOPIK (Korean) decks. If you are studying multiple languages or preparing for multiple exams, everything lives in one app with the same workflow.</p>
     <p>For Japanese-specific scanning and manga use cases, see our <a href="/japanese/">Learn Japanese page</a>. For a broader comparison of how WordDex fits alongside other language apps, see our <a href="/duolingo-alternative/">comparison page</a>.</p>
 
-    <h2>Free to start, Premium for full access</h2>
-    <p>Shake, scan, learn, and review at no cost, with free beginner decks alongside the JLPT decks. Premium unlocks generous lesson creation, full Word Scope access, and an ad-free experience — useful when you are in serious exam-prep mode and want to go deeper on a word.</p>
+    <h2>Is WordDex free for JLPT study?</h2>
+    <p>Yes. Shake, scan, learn, and review at no cost, with free beginner decks alongside the JLPT decks. Premium unlocks generous lesson creation, full Word Scope access, and an ad-free experience — useful when you are in serious exam-prep mode and want to go deeper on a word.</p>
     <p>Available on iOS now. Android is planned. Built by a language learner in Tokyo who needed this tool for personal JLPT study.</p>
 
     <div class="inline-cta">
